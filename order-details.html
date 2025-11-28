@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirm your order details for premium web design.">
+    <title>Order Details - Premium Web Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">PremiumWeb</div>
+        <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="dark-mode-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </nav>
+</header>
+<main>
+    <section class="page fade-in">
+        <h1>Order Details</h1>
+        <p>You have chosen: <span id="chosen-package"></span></p>
+        <form class="details-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="company">Company:</label>
+            <input type="text" id="company">
+            <label for="notes">Additional Notes:</label>
+            <textarea id="notes"></textarea>
+            <button type="submit" class="btn">Confirm Order</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2024 PremiumWeb. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

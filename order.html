@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Place your order for a premium website design.">
+    <title>Order - Premium Web Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">PremiumWeb</div>
+        <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="order.html" class="active">Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="dark-mode-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </nav>
+</header>
+<main>
+    <section class="page fade-in">
+        <h1>Order Your Website</h1>
+        <form action="order-details.html" method="get" class="order-form">
+            <label for="package">Choose a package:</label>
+            <select name="package" id="package" required>
+                <option value="Basic">Basic - $99</option>
+                <option value="Standard">Standard - $199</option>
+                <option value="Premium">Premium - $299</option>
+            </select>
+            <button type="submit" class="btn">Proceed</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2024 PremiumWeb. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
